@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>わんにゃんお薬手帳 — 犬・猫の健康記録</title>
+<style>
+  :root { --accent:#2E86DE; --ink:#0C2A45; --muted:#5A6B7B; --bg:#EAF2FB; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Helvetica Neue",Arial,sans-serif;
+         color:var(--ink); line-height:1.7; background:#fff; text-align:center; }
+  .hero { background:linear-gradient(160deg,#4A9BE8,var(--accent)); color:#fff; padding:64px 20px 56px; }
+  .paw { font-size:54px; }
+  h1 { font-size:26px; margin:12px 0 6px; }
+  .tag { font-size:15px; opacity:.92; margin:0; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+  .feat { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:36px 0; text-align:left; }
+  .feat div { background:var(--bg); border-radius:14px; padding:16px; font-size:14px; }
+  .feat b { color:var(--accent); }
+  a.btn { display:inline-block; margin:6px; padding:11px 20px; border-radius:12px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; font-size:14px; }
+  a.ghost { background:#fff; color:var(--accent); border:1px solid var(--accent); }
+  footer { color:var(--muted); font-size:13px; margin:40px 0 28px; }
+  @media (max-width:520px){ .feat{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="paw">🐾</div>
+    <h1>わんにゃんお薬手帳</h1>
+    <p class="tag">犬と猫のための、広告ゼロの健康記録。通院・お薬・食事・ワクチンを記録して、動物病院でそのまま見せられる。</p>
+  </div>
+
+  <main class="wrap">
+    <div class="feat">
+      <div><b>毎日のお薬チェック</b><br>ワンタップ記録・家族で分担。あげ忘れ防止。</div>
+      <div><b>処方箋を撮るだけ</b><br>端末内OCRで薬名・回数を自動入力。</div>
+      <div><b>獣医サマリー</b><br>お薬・経過・体重・食事・ワクチンを1画面に。PDF出力も。</div>
+      <div><b>フード×体調</b><br>フード切替の時期を記録し、体調変化と照合。</div>
+      <div><b>家族で共有</b><br>iCloud共有で記録を分担（誰がいつあげたか）。</div>
+      <div><b>あなただけのデータ</b><br>記録はiPhoneとiCloudの中だけ。広告なし。</div>
+    </div>
+
+    <p>
+      <a class="btn ghost" href="./privacy/">プライバシーポリシー</a>
+      <a class="btn ghost" href="./support/">サポート</a>
+    </p>
+
+    <footer>
+      お問い合わせ: <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a><br>
+      ※通知や次回日は目安です。健康の判断はかかりつけの獣医師にご相談ください。
+    </footer>
+  </main>
+</body>
+</html>
